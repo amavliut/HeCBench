@@ -15,7 +15,7 @@
 
 using float4 = sycl::float4;
 
-#define NPTS (2048*8)
+#define NPTS (2048*2) // HeCBench: (2048*8) (reduced for the 1-core runs)
 #define NDIM 128
 
 #define M1W  128

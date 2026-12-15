@@ -57,7 +57,7 @@ int main (int argc, char *argv[])
 
   // time range
   const Real time_start = 0.0;
-  const Real time_end = 0.001; //20.0;
+  const Real time_end = 0.00001; // HeCBench: 0.001 (reduced for the 1-core runs)
 
   // initial time step size
   Real dt = 0.02;

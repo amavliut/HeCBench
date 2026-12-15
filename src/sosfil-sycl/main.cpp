@@ -252,7 +252,7 @@ int main(int argc, char** argv)
 #else
   // shared memory size depends on numSignals, so it may cause kernel launch failure
   const int numSignals = 8;
-  const int numSamples = 1000000;
+  const int numSamples = 50000; // HeCBench: 1000000 (reduced for the 1-core runs)
 #endif
 
 #ifdef USE_GPU
